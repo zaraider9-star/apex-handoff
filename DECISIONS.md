@@ -5,6 +5,18 @@ superseded, add a new entry that says so and links back.
 
 ---
 
+## 2026-12-08 — Owner: stop everything
+
+All work in this project is stopped at the owner's request. The daily shadow-report task is
+disabled (not deleted, so it can be resumed). No research run or download is active. Final
+state: 17 candidates tested under the owner protocol, 0 PASS, standing decision NO TRADE, no
+real order ever placed. The Candidate 14 paper ledger stopped after session 2026-12-08 with
+one open paper long (entry 26214.17 on 2026-11-24, SL 24519.39, +0.24R unrealized, 9 of 20
+sessions); it replays from its start date on every run, so a resumed run rebuilds the full
+history without gaps. Candidate 15 remains unrun (needs the owner's local data).
+
+---
+
 ## 2026-11-25 — Candidate 17 (even-week FOMC cycle) REJECTED
 
 Pre-registered in 83bafd1 (Cieslak, Morse & Vissing-Jorgensen, JF 2019). In-sample the rule
